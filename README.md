@@ -1,22 +1,22 @@
 # Kalkulyator
 
-A simple looping calculator built with **Flowgorithm** (`Kalkulator.fprg`). It repeatedly performs basic arithmetic operations until you tell it to stop.
+**Flowgorithm** yordamida yaratilgan oddiy takrorlanuvchi kalkulyator (`Kalkulator.fprg`). Dastur siz to'xtashni buyurmaguningizcha hisob-kitoblarni qayta-qayta bajaradi.
 
-## Features
+## Imkoniyatlari
 
-- **Basic Arithmetic Operations:** Addition (`+`), subtraction (`-`), multiplication (`*`), and division (`/`).
-- **Error Handling:**
-  - Prevents division by zero (`Xatolik: Nolga bo'lish mumkin emas.`).
-  - Reports invalid operators (`Noto'g'ri amal kiritildi.`).
-- **Continuous Loop:** Runs in a `do` loop and keeps asking for new calculations until you enter `to'xtash` (or `TO'XTASH`).
+- **Asosiy arifmetik amallar:** Qo'shish (`+`), ayirish (`-`), ko'paytirish (`*`) va bo'lish (`/`).
+- **Xatoliklarni tekshirish:**
+  - Nolga bo'lishning oldini oladi (`Xatolik: Nolga bo'lish mumkin emas.`).
+  - Noto'g'ri amal kiritilganda xabar beradi (`Noto'g'ri amal kiritildi.`).
+- **Uzluksiz sikl (`do`):** Foydalanuvchi `to'xtash` (yoki `TO'XTASH`) deb yozmaguncha yangi hisob-kitoblar uchun qayta ishga tushaveradi.
 
-## How to Run
+## Ishga tushirish
 
-1. Open [Flowgorithm](https://www.flowgorithm.org/).
-2. Open `Kalkulator.fprg`.
-3. Click **Run** (or press `F5`).
-4. Follow the prompts:
-   - Enter the first number (`Birinchi sonni kiriting:`).
-   - Enter the second number (`Ikkinchi sonni kiriting:`).
-   - Choose an operator: `+`, `-`, `*`, or `/` (`Amalni kiriting (+, -, *, /):`).
-5. After seeing the result, enter any key/character to continue, or type **`to'xtash`** (or **`TO'XTASH`**) to exit.
+1. [Flowgorithm](https://www.flowgorithm.org/) dasturini oching.
+2. `Kalkulator.fprg` faylini yuklang.
+3. **Run** tugmasini bosing (yoki `F5`).
+4. Ko'rsatmalarga amal qiling:
+   - Birinchi sonni kiriting (`Birinchi sonni kiriting:`).
+   - Ikkinchi sonni kiriting (`Ikkinchi sonni kiriting:`).
+   - Amalni tanlang: `+`, `-`, `*` yoki `/` (`Amalni kiriting (+, -, *, /):`).
+5. Natija chiqqandan so'ng davom etish uchun istalgan belgini kiriting, dasturdan chiqish uchun esa **`to'xtash`** (yoki **`TO'XTASH`**) deb yozing.
