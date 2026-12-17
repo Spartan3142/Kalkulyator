@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Takrorlanuvchi Kalkulyator"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Foydalanuvchi to'xtash deb yozmaguncha ishlaydigan oddiy kalkulyator"/>
+        <attribute name="saved" value="2026-12-17 03:01:00 PM"/>
+        <attribute name="created" value="2026-12-17 03:01:00 PM"/>
+        <attribute name="edited" value="2026-12-17 03:01:00 PM"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="num1, num2, result" type="Real" array="False" size=""/>
+            <declare name="operator, choice" type="String" array="False" size=""/>
+            <do expression="choice != &quot;to'xtash&quot; &amp;&amp; choice != &quot;TO'XTASH&quot;">
+                <output expression="&quot;Birinchi sonni kiriting:&quot;" newline="True"/>
+                <input variable="num1"/>
+                <output expression="&quot;Ikkinchi sonni kiriting:&quot;" newline="True"/>
+                <input variable="num2"/>
+                <output expression="&quot;Amalni kiriting (+, -, *, /):&quot;" newline="True"/>
+                <input variable="operator"/>
+                <if expression="operator == &quot;+&quot;">
+                    <then>
+                        <assign variable="result" expression="num1 + num2"/>
+                        <output expression="&quot;Natija: &quot; &amp; result" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="operator == &quot;-&quot;">
+                            <then>
+                                <assign variable="result" expression="num1 - num2"/>
+                                <output expression="&quot;Natija: &quot; &amp; result" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="operator == &quot;*&quot;">
+                                    <then>
+                                        <assign variable="result" expression="num1 * num2"/>
+                                        <output expression="&quot;Natija: &quot; &amp; result" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="operator == &quot;/&quot;">
+                                            <then>
+                                                <if expression="num2 == 0">
+                                                    <then>
+                                                        <output expression="&quot;Xatolik: Nolga bo'lish mumkin emas.&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="result" expression="num1 / num2"/>
+                                                        <output expression="&quot;Natija: &quot; &amp; result" newline="True"/>
+                                                    </else>
+                                                </if>
+                                            </then>
+                                            <else>
+                                                <output expression="&quot;Noto'g'ri amal kiritildi.&quot;" newline="True"/>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;Chiqish uchun 'to'xtash' deb yozing, davom etish uchun istalgan belgini kiriting:&quot;" newline="True"/>
+                <input variable="choice"/>
+            </do>
+            <output expression="&quot;Kalkulyator yopildi.&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
